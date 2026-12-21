@@ -1,0 +1,14 @@
+{
+  "organizationId": "6b2925c65728d14eb955226d",
+  "organizationName": "My organization",
+  "channels": [
+    {
+      "id": "6b29270801be4a856c9ba1ee",
+      "name": "psikologi.by.raka",
+      "displayName": "psikologi.by.raka",
+      "service": "tiktok",
+      "organizationId": "6b2925c65728d14eb955226d"
+    }
+  ],
+  "discoveredAt": "2026-12-21T13:33:40.140966+00:00"
+}
