@@ -1,4 +1,4 @@
-"""Compositor (@zerohourodds flat-vector editorial style for @psikologibyraka):
+"""Compositor (@zerohourodds flat-vector editorial style for @psikologi.by.raka):
 custom_scenes.py smart adapter + OpenCV fail-fast preflight gate + dynamic meter box +
 scene overlay cards + mood tint & micro camera motion + borderless ALL-CAPS subtitles + ambient tension BGM.
 """
@@ -27,7 +27,7 @@ MIN_DURATION_TRIGGER = 60.5
 TARGET_MIN_DURATION = 61.0
 MAX_FILE_BYTES = 40 * 1024 * 1024
 
-BRAND_HANDLE = "@psikologibyraka"
+BRAND_HANDLE = "@psikologi.by.raka"
 
 # @zerohourodds palette + cyan
 SUB_COLOR_DEFAULT = (255, 255, 255)
@@ -857,7 +857,7 @@ def _draw_zerohourodds_overlays(
 
 
 def _render_cta_frame(t: float, total_cta: float) -> Image.Image:
-    """Clean editorial closing card @psikologibyraka appended only if audio < 60.5s."""
+    """Clean editorial closing card @psikologi.by.raka appended only if audio < 60.5s."""
     prog = _ease_out_cubic(t / max(0.1, total_cta))
     yy, xx = np.mgrid[0:HEIGHT, 0:WIDTH].astype(np.float32)
     cx, cy = WIDTH * 0.5, HEIGHT * 0.48

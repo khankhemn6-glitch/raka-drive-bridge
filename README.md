@@ -1,6 +1,6 @@
 # raka-drive-bridge
 
-Worker auto-render & auto-upload otomatis dari Google Drive (`PsikologiRaka_Auto/outbox/`) ke TikTok, Instagram Reels, dan YouTube Shorts (`@psikologibyraka`) via Buffer API, dipicu oleh Google Apps Script lewat `workflow_dispatch`.
+Worker auto-render & auto-upload otomatis dari Google Drive (`PsikologiRaka_Auto/outbox/`) ke TikTok, Instagram Reels, dan YouTube Shorts (`@psikologi.by.raka`) via Buffer API, dipicu oleh Google Apps Script lewat `workflow_dispatch`.
 
 ## Arsitektur
 - **Workflow:** `.github/workflows/drive_to_buffer.yml` (branch `main`, concurrency group `raka-drive-bridge`, `cancel-in-progress: false`)
