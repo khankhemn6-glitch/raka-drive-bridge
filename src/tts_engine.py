@@ -1,4 +1,4 @@
-"""Single-request Gemini 3.8 Flash TTS engine (voice Fola) with safe WAV parsing
+"""Single-request Gemini 3.8 Flash TTS engine (voice Bodi) with safe WAV parsing
 and automatic edge-tts fallback when Gemini quota/API fails.
 """
 
@@ -19,9 +19,12 @@ import requests
 
 GEMINI_TTS_URL = "https://generativelanguage.googleapis.com/v1beta/interactions"
 GEMINI_TTS_MODEL = "gemini-3.8-flash-tts"
-GEMINI_TTS_VOICE = "Fola"
-EDGE_TTS_VOICE = "id-ID-GadisNeural"
-EDGE_TTS_RATE = "+5%"
+GEMINI_TTS_VOICE = "Bodi"
+BASE_DELIVERY_STYLE = (
+    "quiet, intimate, low pitch, calm, persuasive, sharp, natural Indonesian narrator"
+)
+EDGE_TTS_VOICE = "id-ID-ArdiNeural"
+EDGE_TTS_RATE = "+0%"
 SAMPLE_RATE = 24000
 
 
@@ -48,12 +51,14 @@ def extract_scenes(storyboard: Any) -> list[dict[str, str]]:
         ).strip()
         if not text:
             continue
-        style = (
-            item.get("speech_style")
+        scene_style = (
+            item.get("voice_style")
+            or item.get("speech_style")
             or item.get("style")
             or item.get("tone")
-            or "clear, captivating science documentary narrator, natural Indonesian pacing"
+            or ""
         ).strip()
+        style = f"{BASE_DELIVERY_STYLE}; {scene_style}" if scene_style else BASE_DELIVERY_STYLE
         headline = (
             item.get("headline")
             or item.get("title")

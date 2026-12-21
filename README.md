@@ -5,7 +5,7 @@ Worker auto-render & auto-upload otomatis dari Google Drive (`PsikologiRaka_Auto
 ## Arsitektur
 - **Workflow:** `.github/workflows/drive_to_buffer.yml` (branch `main`, concurrency group `raka-drive-bridge`, `cancel-in-progress: false`)
 - **Mode A:** `outbox/<episode>/` berisi `video.mp4` + `caption.txt` + `READY.flag` → langsung upload ke Buffer (`shareNow`).
-- **Mode B:** `outbox/<episode>/` berisi `storyboard.json` + `custom_scenes.py` + `caption.txt` + `READY.flag` → `gemini-3.8-flash-tts` (`Fola`, 1 request utuh, fallback `edge-tts`) → `faster-whisper` (`base`, `id`, `int8`) → render 720x1280@24fps + HUD + karaoke kuning `#FFE852` + ambient pad → upload Buffer (`shareNow`).
+- **Mode B:** `outbox/<episode>/` berisi `storyboard.json` + `custom_scenes.py` + `caption.txt` + `READY.flag` → `gemini-3.8-flash-tts` (`Bodi`, 1 request utuh, fallback `edge-tts`) → `faster-whisper` (`base`, `id`, `int8`) → render 720x1280@24fps gaya `@zerohourodds` + subtitle ALL-CAPS tanpa kotak gelap + ambient pad/tick → upload Buffer (`shareNow`).
 - Setelah sukses (`dry_run != "true"`), folder dipindah ke `uploaded/`, `buffer_result.json` disimpan di dalamnya, dan `state/uploaded_log.json` di-commit kembali ke `main`.
 
 ## Setup 1 Langkah Google Drive (Service Account)
