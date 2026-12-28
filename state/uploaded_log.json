@@ -1278,5 +1278,37 @@
     "audio_status": "gemini-3.8-flash-tts:Bodi",
     "duration_sec": 76.44,
     "timestamp_wib": "2026-12-28T15:27:19.635663+07:00"
+  },
+  {
+    "status": "published",
+    "asset_id": "6b323f3c38821d01ad235186",
+    "organizationId": "6b2925c65728d14eb955226d",
+    "channel_count": 1,
+    "success_count": 1,
+    "failed_count": 0,
+    "channels": [
+      {
+        "service": "tiktok",
+        "channelId": "6b29270801be4a856c9ba1ee",
+        "channelName": "psikologi.by.raka",
+        "status": "published",
+        "post_id": "6b323f3d71989f398814a381"
+      }
+    ],
+    "results_by_service": {
+      "tiktok": {
+        "service": "tiktok",
+        "channelId": "6b29270801be4a856c9ba1ee",
+        "channelName": "psikologi.by.raka",
+        "status": "published",
+        "post_id": "6b323f3d71989f398814a381"
+      }
+    },
+    "timestamp_utc": "2026-12-28T10:51:52.233844+00:00",
+    "folder_name": "video_0054",
+    "mode": "B-3D",
+    "audio_status": "gemini-3.8-flash-tts:Bodi",
+    "duration_sec": 77.28,
+    "timestamp_wib": "2026-12-28T17:51:52.233880+07:00"
   }
 ]
